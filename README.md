@@ -1,24 +1,36 @@
 # Giovanni Brusco
 
-**MSc Finance | Quantitative Research · Systematic Trading · Python**
+**MSc Finance @ Università Cattolica | Financial Analysis & Python**
 
-I build reproducible market-research pipelines and event-driven backtests, with a focus on execution realism, statistical validation, and honest failure analysis. I care more about finding where an edge breaks than polishing a headline return.
+MSc Finance candidate passionate about financial markets, with a clear long-term goal: building a career as a trader. I am especially interested in derivatives, volatility, execution, and market microstructure.
 
-Based in **Milan, Italy** · Open to opportunities in quantitative research, financial/data analysis, and systematic trading.
+Python is the tool I use to turn market questions into testable analysis - from options and implied-volatility surfaces to futures strategies, execution costs, and robust backtesting.
 
-## Selected research
+Based in **Milan, Italy** · Open to opportunities in **Markets, Trading and Sales & Trading**.
+
+## Markets focus
+
+- Futures and options
+- Derivatives pricing, implied volatility and risk-neutral densities
+- Trading strategy analysis, execution and slippage
+- Python for financial data analysis and backtesting
+
+## Selected projects
 
 ### [SPY & ES Intraday Momentum](https://github.com/giovannibrusco/spy-es-intraday-momentum)
 
-Independent replication and validation of an intraday momentum strategy across SPY and ES futures using two market-data sources. Includes frozen anti-overfitting protocols, walk-forward analysis, Deflated Sharpe Ratio, 48 tests, and a documented finding that the edge compressed after 2024.
+Replication and validation of an intraday momentum strategy across SPY and ES futures using two independent market-data sources, including execution costs, walk-forward testing and robustness analysis.
 
 ### [NQ Intraday Breakout](https://github.com/giovannibrusco/nq-intraday-breakout)
 
-Ten-year study of an opening-range breakout on Nasdaq-100 futures. The simulator models daily mark-to-market, overnight stops, gap-aware fills, position sizing, margin constraints, and trading costs, supported by 21 synthetic-data tests.
+Ten-year study of an opening-range breakout on Nasdaq-100 futures. The simulator models daily mark-to-market, overnight stops, gap-aware fills, position sizing, margin constraints and trading costs.
 
-## Toolkit
+## Background
 
-Python · pandas · NumPy · SciPy · PyArrow · pytest · Jupyter · Interactive Brokers · Alpaca · Git
+- MSc in Finance, Università Cattolica del Sacro Cuore - GPA 30/30
+- Coursework in Derivatives, Advanced Derivatives, Econometrics and Quantitative Methods for Finance
+- Exchange semester at Butler University - GPA 4.0/4.0
+- Python: pandas, NumPy, SciPy, statsmodels, Jupyter
 
 ## Contact
 
