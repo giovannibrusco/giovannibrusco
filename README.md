@@ -18,11 +18,11 @@ Replication of Zarattini, Aziz & Barbon (2024) on SPY, cross-validated on ES fut
 
 ### [What moves a backtest: NQ opening range breakout](https://github.com/giovannibrusco/nq-intraday-breakout)
 
-Ten years of one-minute Nasdaq-100 futures data. Eleven simulation corrections net out to +1.1% of PnL, while a single entry-fill assumption moves it by 15.7%. The result is reported as a Sharpe band (1.02 to 1.11) rather than a single point.
+Ten years of one-minute Nasdaq-100 futures data. With realistic stop fills the strategy runs at Sharpe 1.00 with a 16.7% max drawdown, against 35.1% for QQQ buy & hold. Eleven convention corrections together move net PnL by 5.8%, while a single fill convention moves it by 20.2%. Even the benchmark shifts with the time grid alone (QQQ Sharpe 0.64 vs 0.77), so the audit reports which assumption carries each number.
 
-### Bitcoin volatility risk premium (MSc thesis)
+### [Bitcoin volatility risk premium (MSc thesis)](https://github.com/giovannibrusco/btc-vrp-strategy)
 
-A systematic short-volatility strategy on Deribit BTC options, delta-hedged with futures. The code is being revised and will be published here; available on request in the meantime.
+A systematic short-volatility strategy on Deribit BTC options, delta-hedged with futures. Implied volatility exceeded realized on 74% of days (+6.2 vol points on average). An October 2026 audit of my own backtest found two biases: corrected, in-sample Sharpe falls from 1.75 to 0.83 (p = 0.12, not significant), out-of-sample is 2.16 on only 9 trades, and the SPY cross-asset check gives 0.79. Published as a research and engineering exercise, with the errata in the repo.
 
 ## Toolkit
 
